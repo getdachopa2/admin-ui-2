@@ -12,6 +12,7 @@ import KartDurumRaporu from '@/pages/KartDurumRaporu';
 import ParametreDurumKontrol from '@/pages/ParametreDurumKontrol';
 import Changelog from '@/pages/Changelog';
 import ThreeDSession from '@/pages/ThreeDSession';
+import PaycellLanding from '@/pages/PaycellLanding';
 
 
 const router = createBrowserRouter([
@@ -19,7 +20,8 @@ const router = createBrowserRouter([
     path: '/',
     element: <Shell />,
     children: [
-      { index: true, element: <Dashboard /> },
+      { index: true, element: <PaycellLanding /> },
+      { path: 'dashboard', element: <Dashboard /> },
       { path: 'kanal-kontrol-botu', element: <KanalKontrolBotu /> },
       { path: 'banka-regression-botu', element: <BankaRegressionBotu /> },
       { path: 'test-results', element: <TestResults /> },
